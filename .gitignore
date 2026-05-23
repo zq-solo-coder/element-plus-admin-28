@@ -3,3 +3,6 @@ node_modules
 *.local
 dist
 upload.ps1
+# Build artifacts
+.pnpm-store
+dist
